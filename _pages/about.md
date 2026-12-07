@@ -29,7 +29,7 @@ I received my B.Eng. in Electronic and Information Engineering from <a href="htt
 
 From March to August 2026, I was an algorithm intern with the Wan team at [Tongyi Lab, Alibaba Group](https://tongyi.aliyun.com/), working on multimodal generative models for image, video, and audio generation. From May 2025 to Dec 2025, I worked as a research intern at [Sony Research](https://research.sony/), focusing on generative 3D vision.
 
-<p class="research-focus">My research interests focus on generative modeling, including image and video generation and generative 3D vision.</p>
+<p class="research-focus">My research interests focus on generative modeling, including image and video generation and generative 3D vision. Recently, I have also been exploring the post-training of LLMs.</p>
 
 <!-- I am also a photography lover—[check out my selected photos here](photowall/photowall.html)! -->
 I am also a photography lover — <a href="{{ '/portfolio/' | relative_url }}" target="_self">check out my portfolio here</a>!
@@ -182,6 +182,21 @@ Michal Nazarczuk, Sibi Catley‑Chandar, Thomas Tanay, Richard Shaw, Eduardo Pé
 <section class="home-section section-projects" id="-projects" aria-labelledby="heading-projects" markdown="1">
 
 ## Projects {#heading-projects}
+
+<div class="paper-box" markdown="0">
+  <div class="paper-box-image">
+    <div>
+      <div class="badge">Reddit Reply Bot</div>
+      <img src="{{ '/images/reddit-bot-architecture.png' | relative_url }}" alt="Training pipeline from Reddit posts through preference pair selection and length-balanced DPO" width="1840" height="987" loading="lazy">
+    </div>
+  </div>
+  <div class="paper-box-text">
+    <p><strong>Teaching a Reddit Bot to Write Better Replies</strong><br>
+    <em>CMU 10-623 · Second Place at the Final Poster Session</em></p>
+    <p>Post-trained Qwen3.5-2B to generate more useful Reddit replies through reward model-guided preference data construction and length-balanced DPO. The resulting model outperformed both the original Qwen model and the vanilla DPO baseline across all seven evaluation metrics, while using 96% fewer preference pairs than vanilla DPO.</p>
+    <p><a href="https://zachary-zhexiao.github.io/reddit-dpo-alignment/">Project Page</a> <a href="https://github.com/zachary-zhexiao/reddit-dpo-alignment">Code</a></p>
+  </div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Smart Medicine Box</div><img src='images/smart_medicine_box.png' alt="Smart Medicine Box prototype" loading="lazy" width="80%"></div></div>
 <div class='paper-box-text' markdown="1">
