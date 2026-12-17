@@ -56,7 +56,7 @@ I am also a photography lover — <a href="{{ '/portfolio/' | relative_url }}" t
 
 ## News {#heading-news}
 
-- *2026.09:* Submitted a first-author paper to **ICLR 2027**.
+- *2026.12:* My first-author paper, [LBTD](https://openreview.net/forum?id=TtpwEY0i4O), has been accepted to **ICLR 2027**.
 - *2026.08:* Completed my *algorithm internship* at **Alibaba Tongyi Lab**.
 - *2025.12:* Completed my research internship at **Sony Research**, with a first-author paper under review at **KBS**.
 
@@ -83,6 +83,20 @@ I am also a photography lover — <a href="{{ '/portfolio/' | relative_url }}" t
 <section class="home-section section-publications" id="-publications" aria-labelledby="heading-publications" markdown="1">
 
 ## Publications {#heading-publications}
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/ICLR_2027.png' alt="LLFF results comparing fixed pseudo-HR, four stages of trajectory distillation, and ground truth" loading="lazy" width="1600" height="482"></div></div>
+<div class='paper-box-text' markdown="1">
+**Latent Bridge Trajectory Distillation for 3D Super-Resolution**
+{: style="text-wrap: balance;"}
+
+**Zhe Xiao**, Jun Xiao, Jiarong Lian, Yushen Zuo, Hao Xie, Kin-man Lam
+
+**ICLR 2027**
+
+[paper](https://openreview.net/forum?id=TtpwEY0i4O)
+
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICASSP 2025</div><img src='images/ICASSP_2025.png' alt="Overview of See In Detail: sparse-view 3D Gaussian splatting" loading="lazy" width="80%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -217,7 +231,7 @@ Built an end-to-end digital medication management prototype integrating hardware
 ## Experience {#heading-experience}
 
 - *2026.03 – 2026.08* Algorithm Intern, Wan Team, Alibaba Tongyi Lab, Hangzhou, China.
-- *2025.05 – 2025.12* Research Intern, Sony Research, Research & Development Center, Beijing, China.
+- *2025.05 – 2025.12* Research Intern, Sony Research, Beijing, China.
 - *2025.02 – 2025.04* *Student Assistant*, The Hong Kong Polytechnic University.
 
 </section>
