@@ -101,7 +101,6 @@ I am also a photography lover — <a href="{{ '/portfolio/' | relative_url }}" t
 <div class='paper-box'><a class='paper-box-image' href='https://arxiv.org/pdf/2612.23217#page=3' title="View Figure 2 in the PDF"><img src='images/MEAKO.png' alt="MEAKO overview showing the progress monitor, router agent, direction experts, and search state" loading="lazy" width="6994" height="3377"></a>
 <div class='paper-box-text' markdown="1">
 **Bundle Within, Hand Off Across: Decision Ownership for LLM Kernel Optimization**
-{: style="text-wrap: balance;"}
 
 Lin Gao, Ziqi Liu, **Zhe Xiao**
 
