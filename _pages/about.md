@@ -25,7 +25,7 @@ redirect_from:
 
 I am an M.S. student in Electrical and Computer Engineering at <a href='https://www.cmu.edu'>Carnegie Mellon University</a>, advised by [Prof. Fernando De La Torre](https://scholar.google.com/citations?user=YB8_6gkAAAAJ&hl=en) at the [Robotics Institute](https://www.ri.cmu.edu/).
 
-I received my B.Eng. in Electronic and Information Engineering from <a href="https://www.polyu.edu.hk/">The Hong Kong Polytechnic University</a>. I collaborate closely with <a href="https://junxiao01.github.io/">Dr. Jun Xiao</a> and was supervised by <a href="https://scholar.google.com.hk/citations?user=6yK7bewAAAAJ">Prof. Kenneth Kin-Man Lam</a> on 3D vision. I am also grateful for the mentorship of <a href="https://scholar.google.com.au/citations?hl=en&user=BzXhftkAAAAJ">Prof. Wenjing Jia</a> at <a href="https://www.uts.edu.au/">University of Technology Sydney</a>, Sydney.
+I received my B.Eng. in Electronic and Information Engineering from <a href="https://www.polyu.edu.hk/">The Hong Kong Polytechnic University</a>. I collaborate closely with <a href="https://junxiao01.github.io/">Dr. Jun Xiao</a> and was supervised by <a href="https://scholar.google.com.hk/citations?user=6yK7bewAAAAJ">Prof. Kenneth Kin-Man Lam</a> on 3D vision.
 
 From March to August 2026, I was an algorithm intern with the Wan team at [Tongyi Lab, Alibaba Group](https://tongyi.aliyun.com/), working on multimodal generative models for image, video, and audio generation. From May 2025 to Dec 2025, I worked as a research intern at [Sony Research](https://research.sony/), focusing on generative 3D vision.
 
@@ -84,7 +84,7 @@ I am also a photography lover — <a href="{{ '/portfolio/' | relative_url }}" t
 
 ## Publications {#heading-publications}
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/ICLR_2027.png' alt="LLFF results comparing fixed pseudo-HR, four stages of trajectory distillation, and ground truth" loading="lazy" width="1600" height="482"></div></div>
+<div class='paper-box'><div class='paper-box-image'><img src='images/ICLR_2027.png' alt="LLFF results comparing fixed pseudo-HR, four stages of trajectory distillation, and ground truth" loading="lazy" width="1600" height="482"></div>
 <div class='paper-box-text' markdown="1">
 **Latent Bridge Trajectory Distillation for 3D Super-Resolution**
 {: style="text-wrap: balance;"}
@@ -98,7 +98,21 @@ I am also a photography lover — <a href="{{ '/portfolio/' | relative_url }}" t
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICASSP 2025</div><img src='images/ICASSP_2025.png' alt="Overview of See In Detail: sparse-view 3D Gaussian splatting" loading="lazy" width="80%"></div></div>
+<div class='paper-box'><a class='paper-box-image' href='https://arxiv.org/pdf/2612.23217#page=3' title="View Figure 2 in the PDF"><img src='images/MEAKO.png' alt="MEAKO overview showing the progress monitor, router agent, direction experts, and search state" loading="lazy" width="6994" height="3377"></a>
+<div class='paper-box-text' markdown="1">
+**Bundle Within, Hand Off Across: Decision Ownership for LLM Kernel Optimization**
+{: style="text-wrap: balance;"}
+
+Lin Gao, Ziqi Liu, **Zhe Xiao**
+
+**Arxiv 2026**
+
+[paper](https://arxiv.org/abs/2612.23217)
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><img src='images/ICASSP_2025.png' alt="Overview of See In Detail: sparse-view 3D Gaussian splatting" loading="lazy" width="80%"></div>
 <div class='paper-box-text' markdown="1">
 **See In Detail: Enhancing Sparse-view 3D Gaussian Splatting with Local Depth and Semantic Regularization**
   

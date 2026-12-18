@@ -28,7 +28,7 @@
       </nav>
     </div>
   </header>
-  <div class="home-shell">
+  <main id="main-content" class="home-shell">
     <aside class="identity" aria-label="Personal profile">
       <img class="portrait" src="{{ site.author.avatar | relative_url }}" alt="{{ site.author.name | escape }}" width="512" height="512" fetchpriority="high">
       <h1>{{ site.author.name }}</h1>
@@ -42,8 +42,8 @@
       </div>
       <p class="personal-note">{{ site.description }}</p>
     </aside>
-    <main id="main-content" class="home-content">{{ content }}</main>
-  </div>
+    {{ content }}
+  </main>
   <footer class="home-footer">
     <div class="footer-line"><span>{{ site.author.name }}</span><a href="#about-me">Back to top ↑</a></div>
     {% include footer.html %}
