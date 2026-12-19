@@ -219,7 +219,7 @@ Michal Nazarczuk, Sibi Catley‑Chandar, Thomas Tanay, Richard Shaw, Eduardo Pé
   </div>
   <div class="paper-box-text">
     <p><strong>Teaching a Reddit Bot to Write Better Replies</strong><br>
-    <em>CMU 10-623 · Second Place at the Final Poster Session</em></p>
+    <em>CMU 10-623 · Second Place at the Final Poster Session · Developed Nov. 2026</em></p>
     <p>Post-trained Qwen3.5-2B to generate more useful Reddit replies through reward model-guided preference data construction and length-balanced DPO. The resulting model outperformed both the original Qwen model and the vanilla DPO baseline across all seven evaluation metrics, while using 96% fewer preference pairs than vanilla DPO.</p>
     <p><a href="https://zachary-zhexiao.github.io/reddit-dpo-alignment/">Project Page</a> <a href="https://github.com/zachary-zhexiao/reddit-dpo-alignment">Code</a></p>
   </div>
