@@ -93,7 +93,7 @@ I am also a photography lover — <a href="{{ '/portfolio/' | relative_url }}" t
 
 **ICLR 2027**
 
-[paper](https://openreview.net/forum?id=TtpwEY0i4O)
+[paper](https://arxiv.org/abs/2612.34705)
 
 </div>
 </div>
